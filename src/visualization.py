@@ -2,7 +2,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Load cleaned dataset
+
 df = pd.read_csv("output/netflix_cleaned.csv")
 
 
