@@ -1,5 +1,17 @@
+# Dataset
 data/
-output/netflix_cleaned.csv
+
+# Python cache
 __pycache__/
+*.pyc
+
+# Virtual environment
 .venv/
 venv/
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
